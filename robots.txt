@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://jocular-rolypoly-a0e96b.netlify.app/sitemap.xml
